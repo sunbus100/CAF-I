@@ -3,7 +3,6 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2506.08430-b31b1b.svg)](https://arxiv.org/abs/2506.08430)
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-orange)](https://huggingface.co/)
 
 > **CAF-I**: A state-of-the-art multi-agent framework leveraging Large Language Models for enhanced sarcasm and irony detection through collaborative intelligence.
 
@@ -249,7 +248,7 @@ For questions and support:
 
 <p align="center">
   <a href="https://arxiv.org/abs/2506.08430">Paper</a> •
-  <a href="https://huggingface.co/">Models</a> •
   <a href="#-datasets">Datasets</a> •
-  <a href="#-results">Results</a>
+  <a href="#-results">Results</a> •
+  <a href="#-citation">Citation</a>
 </p>
